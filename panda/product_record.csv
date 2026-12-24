@@ -1,38 +1,46 @@
 pid,pname,category,brand,mrp,quantity
-1,Wireless Mouse,Electronics,Logitech,799,35
-2,Bluetooth Headphones,Electronics,boAt,1499,22
+1,Wireless Mouse,Electronics,Logitech,799,
+2,Bluetooth Headphones,electronics,boAt,1499,22
 3,USB-C Cable,Accessories,Portronics,299,80
+3,USB-C Cable,Accessories,Portronics,299,80
+
 4,Laptop Stand,Accessories,Amazon Basics,999,18
-5,Mechanical Keyboard,Electronics,Redragon,2499,12
+5,Mechanical Keyboard,Electronics,Redragon,2499,
+4,Laptop Stand,accessories,Amazon Basics,999,18
+
 6,Water Bottle,Home & Kitchen,Milton,499,45
 7,Lunch Box,Home & Kitchen,Cello,649,30
-8,Running Shoes,Footwear,Campus,1799,16
-9,Casual T-Shirt,Clothing,Puma,999,25
+8,Running Shoes,Footwear,Campus,1799,
+9,Casual T-Shirt,Clothing,,999,25
+
+9,Casual T-Shirt,Clothing,,999,25
 10,Jeans,Clothing,Levis,2299,14
 11,Smart Watch,Electronics,Noise,2999,20
 12,Power Bank,Electronics,Ambrane,1299,27
 13,Notebook Pack,Stationery,Classmate,199,100
+13,Notebook Pack,Stationery,Classmate,199,100
+
 14,Ball Pen Pack,Stationery,Reynolds,120,75
-15,Desk Lamp,Home & Kitchen,Wipro,899,19
+15,Desk Lamp,Home & Kitchen,,899,19
 16,Table Fan,Home & Kitchen,Usha,1899,11
 17,Face Wash,Personal Care,Nivea,249,40
 18,Shampoo,Personal Care,Dove,399,32
 19,Hair Dryer,Personal Care,Philips,1599,9
 20,Electric Kettle,Home & Kitchen,Prestige,1299,17
 21,Rice Cooker,Home & Kitchen,Havells,2499,8
-22,Pressure Cooker,Home & Kitchen,Prestige,2199,13
+22,Pressure Cooker,,Prestige,2199,13
 23,Yoga Mat,Fitness,Boldfit,799,24
-24,Dumbbell Set,Fitness,Kore,1499,10
+24,Dumbbell Set,Fitness,,1499,10
 25,Cricket Bat,Sports,SG,1999,7
 26,Football,Sports,Nivia,699,21
 27,Badminton Racket,Sports,Yonex,1299,15
-28,Travel Backpack,Bags,Wildcraft,1799,18
+28,Travel Backpack,Bags,Wildcraft,1799,
 29,Wallet,Accessories,Woodland,799,26
 30,Sunglasses,Accessories,Fastrack,1199,23
 31,LED Bulb,Home & Kitchen,Syska,149,90
-32,Extension Board,Electronics,Anchor,599,28
+32,Extension Board,,Anchor,599,28
 33,Webcam,Electronics,HP,2199,12
-34,Laptop Sleeve,Accessories,Targus,899,20
+34,Laptop Sleeve,Accessories,Targus,899,
 35,Printer Paper,Stationery,JK Paper,299,55
 36,Stapler,Stationery,Kangaro,179,42
 37,Air Freshener,Home & Kitchen,Godrej,199,33
@@ -45,7 +53,7 @@ pid,pname,category,brand,mrp,quantity
 44,HDMI Cable,Accessories,UGREEN,499,34
 45,Gaming Mouse Pad,Accessories,Redgear,399,27
 46,Saree,Clothing,Biba,1999,9
-47,Hoodie,Clothing,H&M,1799,13
+47,Hoodie,Clothing,H&M,1799,
 48,Sandals,Footwear,Bata,899,24
-49,Office Chair,Furniture,Green Soul,6999,6
+49,Office Chair,,Green Soul,6999,6
 50,Bookshelf,Furniture,Nilkamal,3499,5

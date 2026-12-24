@@ -1,0 +1,17 @@
+pid,pname,category,brand,mrp,quantity
+1,Wireless Mouse,Electronics,Logitech,799,
+2,Bluetooth Headphones,electronics,boAt,1499,22
+3,USB-C Cable,,Portronics,299,80
+3,USB-C Cable,Accessories,Portronics,,80
+
+4,Laptop Stand,accessories,Amazon Basics,999,18
+5,Mechanical Keyboard,Electronics,Redragon,2499,
+4,Laptop Stand,accessories,Amazon Basics,999,18
+
+6,water Bottle,home & Kitchen,Milton,,45
+7,Lunch Box,Home & Kitchen,Cello,649,30
+8,Running Shoes,,Campus,1799,
+9,Casual T-Shirt,Clothing,,999,25
+
+9,Casual T-Shirt,Clothing,,,25
+10,Jeans,Clothing,Levis,2299,14

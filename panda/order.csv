@@ -1,0 +1,16 @@
+order_id,pid,customer_name,quantity,city
+201,101,Rahul,1,Pune
+202,102,Sneha,2,Mumbai
+203,103,Amit,3,Nashik
+204,104,Priya,2,Pune
+205,105,Rohit,1,Nagpur
+206,101,Neha,1,Mumbai
+207,107,Karan,2,Pune
+208,108,Pooja,1,Nashik
+209,110,Vikas,1,Delhi
+210,112,Anjali,2,Pune
+211,115,Om,3,Mumbai
+212,102,Sakshi,1,Nagpur
+213,106,Akash,1,Pune
+214,109,Riya,2,Delhi
+215,113,Sameer,4,Nashik
