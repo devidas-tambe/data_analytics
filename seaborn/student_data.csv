@@ -1,0 +1,51 @@
+reg_no,name,gender,branch,cousolername,course,fees,paid_fees,remaining,month_name
+1001,Aarav Sharma,Male,Karve Nagar,Priya,Data Analytics,45000,30000,15000,January
+1002,Ananya Patil,Female,Hadapsar,Rahul,Data Science,60000,60000,0,February
+1003,Rohan Deshmukh,Male,Chinchwad,Sneha,Python Development,35000,20000,15000,March
+1004,Isha Kulkarni,Female,Nagpur,Amit,Web Development,40000,25000,15000,April
+1005,Siddharth Joshi,Male,Karve Nagar,Priya,Java Development,38000,38000,0,May
+1006,Kavya More,Female,Hadapsar,Rahul,Data Analytics,45000,15000,30000,June
+1007,Aditya Pawar,Male,Chinchwad,Sneha,Data Science,60000,40000,20000,July
+1008,Snehal Jadhav,Female,Nagpur,Amit,Python Development,35000,35000,0,August
+1009,Omkar Shinde,Male,Karve Nagar,Priya,Web Development,40000,10000,30000,September
+1010,Neha Chavan,Female,Hadapsar,Rahul,Java Development,38000,28000,10000,October
+1011,Vedant Gaikwad,Male,Chinchwad,Sneha,Data Analytics,45000,45000,0,November
+1012,Pooja Bhosale,Female,Nagpur,Amit,Data Science,60000,30000,30000,December
+1013,Atharva Kapse,Male,Karve Nagar,Priya,Python Development,35000,20000,15000,January
+1014,Rutuja Wankhede,Female,Hadapsar,Rahul,Web Development,40000,40000,0,February
+1015,Nikhil Thakur,Male,Chinchwad,Sneha,Java Development,38000,18000,20000,March
+1016,Sakshi Gawande,Female,Nagpur,Amit,Data Analytics,45000,25000,20000,April
+1017,Yash Mahajan,Male,Karve Nagar,Priya,Data Science,60000,50000,10000,May
+1018,Mrunal Kale,Female,Hadapsar,Rahul,Python Development,35000,35000,0,June
+1019,Harsh Vaidya,Male,Chinchwad,Sneha,Web Development,40000,20000,20000,July
+1020,Aditi Salunkhe,Female,Nagpur,Amit,Java Development,38000,10000,28000,August
+1021,Kunal Ingle,Male,Karve Nagar,Priya,Data Analytics,45000,20000,25000,September
+1022,Tanvi Suryawanshi,Female,Hadapsar,Rahul,Data Science,60000,60000,0,October
+1023,Pranav Khandare,Male,Chinchwad,Sneha,Python Development,35000,10000,25000,November
+1024,Shruti Nikam,Female,Nagpur,Amit,Web Development,40000,30000,10000,December
+1025,Akash Rathod,Male,Karve Nagar,Priya,Java Development,38000,38000,0,January
+1026,Diya Pande,Female,Hadapsar,Rahul,Data Analytics,45000,35000,10000,February
+1027,Saurabh Bansode,Male,Chinchwad,Sneha,Data Science,60000,20000,40000,March
+1028,Manasi Patwardhan,Female,Nagpur,Amit,Python Development,35000,25000,10000,April
+1029,Ritesh Kharat,Male,Karve Nagar,Priya,Web Development,40000,40000,0,May
+1030,Vaishnavi Dhumal,Female,Hadapsar,Rahul,Java Development,38000,20000,18000,June
+1031,Abhishek Nair,Male,Chinchwad,Sneha,Data Analytics,45000,10000,35000,July
+1032,Mitali Desai,Female,Nagpur,Amit,Data Science,60000,45000,15000,August
+1033,Shreyas Gite,Male,Karve Nagar,Priya,Python Development,35000,35000,0,September
+1034,Komal Zore,Female,Hadapsar,Rahul,Web Development,40000,15000,25000,October
+1035,Parth Borkar,Male,Chinchwad,Sneha,Java Development,38000,30000,8000,November
+1036,Riya Kothari,Female,Nagpur,Amit,Data Analytics,45000,40000,5000,December
+1037,Tejas Nimbalkar,Male,Karve Nagar,Priya,Data Science,60000,25000,35000,January
+1038,Payal Dhande,Female,Hadapsar,Rahul,Python Development,35000,20000,15000,February
+1039,Nilesh Mankar,Male,Chinchwad,Sneha,Web Development,40000,35000,5000,March
+1040,Sonal Bhoyar,Female,Nagpur,Amit,Java Development,38000,38000,0,April
+1041,Akshay Kadu,Male,Karve Nagar,Priya,Data Analytics,45000,30000,15000,May
+1042,Pallavi Raut,Female,Hadapsar,Rahul,Data Science,60000,10000,50000,June
+1043,Chinmay Doke,Male,Chinchwad,Sneha,Python Development,35000,30000,5000,July
+1044,Madhura Kale,Female,Nagpur,Amit,Web Development,40000,20000,20000,August
+1045,Swapnil Mhaske,Male,Karve Nagar,Priya,Java Development,38000,25000,13000,September
+1046,Aishwarya Landge,Female,Hadapsar,Rahul,Data Analytics,45000,45000,0,October
+1047,Pratik Bawane,Male,Chinchwad,Sneha,Data Science,60000,35000,25000,November
+1048,Gauri Kendre,Female,Nagpur,Amit,Python Development,35000,15000,20000,December
+1049,Mayuri Dandekar,Female,Karve Nagar,Priya,Web Development,40000,30000,10000,January
+1050,Saniya Shaikh,Female,Hadapsar,Rahul,Java Development,38000,18000,20000,February
